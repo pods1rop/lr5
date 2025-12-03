@@ -1,0 +1,36 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MicroserviceRelease", "MicroserviceRelease\MicroserviceRelease.csproj", "{4A221E28-0AF0-4A87-AA87-2EFF1B294378}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MicroserviceRecordLabel", "MicroserviceRecordLabel\MicroserviceRecordLabel.csproj", "{F5DE1FE8-88D4-4135-8BDA-40197C0EF9A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MicroserviceCompositeReleaseAndRecordLabel", "MicroserviceCompositeReleaseAndRecordLabel\MicroserviceCompositeReleaseAndRecordLabel.csproj", "{276E1056-275D-4D8E-B4FB-E466DD4C3646}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A221E28-0AF0-4A87-AA87-2EFF1B294378}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A221E28-0AF0-4A87-AA87-2EFF1B294378}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A221E28-0AF0-4A87-AA87-2EFF1B294378}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A221E28-0AF0-4A87-AA87-2EFF1B294378}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F5DE1FE8-88D4-4135-8BDA-40197C0EF9A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5DE1FE8-88D4-4135-8BDA-40197C0EF9A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5DE1FE8-88D4-4135-8BDA-40197C0EF9A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5DE1FE8-88D4-4135-8BDA-40197C0EF9A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{276E1056-275D-4D8E-B4FB-E466DD4C3646}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{276E1056-275D-4D8E-B4FB-E466DD4C3646}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{276E1056-275D-4D8E-B4FB-E466DD4C3646}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{276E1056-275D-4D8E-B4FB-E466DD4C3646}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
+
+
